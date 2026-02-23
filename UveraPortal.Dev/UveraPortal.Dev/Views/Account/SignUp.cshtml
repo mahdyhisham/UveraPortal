@@ -1,0 +1,68 @@
+@model SignUpViewModel
+@{
+    ViewData["Title"] = "Sign Up - Uvera Residents Portal";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="card">
+    <div class="logo">U</div>
+    <h1>Ready To Sign Up</h1>
+    <p class="subtitle">Uvera Residents Portal</p>
+
+    <form method="post" asp-action="SignUp" asp-controller="Account" style="width:100%">
+
+        <div class="row-2 d-flex justify-content-between align-content-center">
+            <div class="form-group d-inline-block">
+                <label asp-for="FirstName">First Name</label>
+                <input asp-for="FirstName" type="text" placeholder="John" />
+                <span asp-validation-for="FirstName" class="validation-message"></span>
+            </div>
+            <div class="form-group d-inline-block">
+                <label asp-for="LastName">Last Name</label>
+                <input asp-for="LastName" type="text" placeholder="Doe" />
+                <span asp-validation-for="LastName" class="validation-message"></span>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Email">Email  </label>
+            <input asp-for="Email" type="text" placeholder="resident@uvera.com" />
+            <span asp-validation-for="Email" class="validation-message"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="PhoneNumber">Unit Number</label>
+            <input asp-for="PhoneNumber" type="text" placeholder="+20" />
+            <span asp-validation-for="PhoneNumber" class="validation-message"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="UserType">Account Type</label>
+            <div class="user-type-group">
+                <div class="user-type-option">
+                    <input asp-for="UserType" type="radio" value="Owner" id="usertype-owner"  />
+                    <label for="usertype-owner" class="user-type-label">Owner</label>
+                </div>
+                <div class="user-type-option">
+                    <input asp-for="UserType" type="radio" value="Guest" id="usertype-guest" checked />
+                    <label for="usertype-guest" class="user-type-label">Guest</label>
+                </div>
+            </div>
+            <span asp-validation-for="UserType" class="validation-message"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="Password">Password</label>
+            <input asp-for="Password" type="password" placeholder="········" />
+            <span asp-validation-for="Password" class="validation-message"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="ConfirmPassword">Confirm Password</label>
+            <input asp-for="ConfirmPassword" type="password" placeholder="········" />
+            <span asp-validation-for="ConfirmPassword" class="validation-message"></span>
+        </div>
+
+        <input type="submit" class="btn-primary" value="Create Account" />
+    </form>
+
+    <span class="secure-badge">🔒 Secure Resident Authentication</span>
+</div>

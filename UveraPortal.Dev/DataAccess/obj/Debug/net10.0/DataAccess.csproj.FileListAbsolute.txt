@@ -1,0 +1,12 @@
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\bin\Debug\net10.0\DataAccess.deps.json
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\bin\Debug\net10.0\DataAccess.dll
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\bin\Debug\net10.0\DataAccess.pdb
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\DataAccess.csproj.AssemblyReference.cache
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfoInputs.cache
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfo.cs
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\DataAccess.csproj.CoreCompileInputs.cache
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\DataAccess.dll
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\refint\DataAccess.dll
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\DataAccess.pdb
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\DataAccess\obj\Debug\net10.0\ref\DataAccess.dll

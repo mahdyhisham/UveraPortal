@@ -1,0 +1,15 @@
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\bin\Debug\net10.0\BusinessLogicLayer.deps.json
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\bin\Debug\net10.0\BusinessLogicLayer.dll
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\bin\Debug\net10.0\BusinessLogicLayer.pdb
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\bin\Debug\net10.0\DataAccess.dll
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\bin\Debug\net10.0\DataAccess.pdb
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\BusinessLogicLayer.csproj.AssemblyReference.cache
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\BusinessLogicLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\BusinessLogicLayer.AssemblyInfoInputs.cache
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\BusinessLogicLayer.AssemblyInfo.cs
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\BusinessLogicLayer.csproj.CoreCompileInputs.cache
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\Business.450209FB.Up2Date
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\BusinessLogicLayer.dll
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\refint\BusinessLogicLayer.dll
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\BusinessLogicLayer.pdb
+D:\BackEnd_test\Uvera_Portal_Demo\UveraPortal.Dev\BusinessLogicLayer\obj\Debug\net10.0\ref\BusinessLogicLayer.dll
